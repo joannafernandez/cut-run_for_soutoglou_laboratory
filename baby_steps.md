@@ -34,7 +34,7 @@ basespace download project -i <i> -o <'/path/to/project/output'>
 ```
 move files out of containers 
 ```bash
-find /path/to/project/output/  -name "*.fastq.gz" -exec mv {} /path/to/project/output/
+find /path/to/project/output/  -name "*.fastq.gz" -exec mv {} /path/to/project/output/ \;
 ```
 ---
 
